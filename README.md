@@ -7,15 +7,20 @@ A full-stack e-commerce web application built with **PHP** and **MySQL**. Custom
  
 ## Screenshots
  
-| Home page | Product details |
-|---|---|
-| ![Home](<img width="1913" height="966" alt="Screenshot 2026-12-21 193301" src="https://github.com/user-attachments/assets/f4146802-6a03-421b-9a56-0fcf78f9cdc2" />
-)![Uploading Screenshot 2026-12-21 193301.png…]()
-) | ![Product](screenshots/product.png) |
+| Home page | 
+
+ (<img width="1913" height="966" alt="Screenshot 2026-12-21 193301" src="https://github.com/user-attachments/assets/f4146802-6a03-421b-9a56-0fcf78f9cdc2" />
+ 
+| Product details |
+
+(   <img width="1917" height="965" alt="Screenshot 2026-12-21 203152" src="https://github.com/user-attachments/assets/529916f9-8f95-440e-8855-0ab2958c8f9f" />
+)
  
 | Admin dashboard | Add product |
-|---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Add product](screenshots/add-product.png) |
+
+| ( <img width="1911" height="964" alt="Screenshot 2026-12-21 203423" src="https://github.com/user-attachments/assets/bd67e544-b1b7-4e23-9229-1898eb67c5f9" />)
+
+| ![Add product](screenshots/add-product.png) |
  
 > Add your own screenshots to a `screenshots` folder using the file names above.
  
