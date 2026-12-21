@@ -3,26 +3,31 @@
  
 A full-stack e-commerce web application built with **PHP** and **MySQL**. Customers can browse products, search, filter and review items, while the admin manages products and categories through a dedicated panel.
  
-> A sample project.
+A sample project.
  
 ## Screenshots
  
 | Home page | 
 
- (<img width="1913" height="966" alt="Screenshot 2026-12-21 193301" src="https://github.com/user-attachments/assets/f4146802-6a03-421b-9a56-0fcf78f9cdc2" />
+ <img width="1913" height="966" alt="Screenshot 2026-12-21 193301" src="https://github.com/user-attachments/assets/f4146802-6a03-421b-9a56-0fcf78f9cdc2" />
+
+|Login Page |
+
+<img width="1902" height="968" alt="Screenshot 2026-12-21 204041" src="https://github.com/user-attachments/assets/3048f3ce-a5b4-4bfc-a9f5-cbf6990baa8b" />
  
 | Product details |
 
-(   <img width="1917" height="965" alt="Screenshot 2026-12-21 203152" src="https://github.com/user-attachments/assets/529916f9-8f95-440e-8855-0ab2958c8f9f" />
-)
+   <img width="1917" height="965" alt="Screenshot 2026-12-21 203152" src="https://github.com/user-attachments/assets/529916f9-8f95-440e-8855-0ab2958c8f9f" />
  
-| Admin dashboard | Add product |
+| Admin dashboard | 
 
-| ( <img width="1911" height="964" alt="Screenshot 2026-12-21 203423" src="https://github.com/user-attachments/assets/bd67e544-b1b7-4e23-9229-1898eb67c5f9" />)
+ <img width="1911" height="964" alt="Screenshot 2026-12-21 203423" src="https://github.com/user-attachments/assets/bd67e544-b1b7-4e23-9229-1898eb67c5f9" />
 
-| ![Add product](screenshots/add-product.png) |
+| Add product |
+
+<img width="1898" height="946" alt="Screenshot 2026-12-21 203842" src="https://github.com/user-attachments/assets/62c3b05a-8f11-420d-9bc1-b323f03caa74" />
  
-> Add your own screenshots to a `screenshots` folder using the file names above.
+ Add your own screenshots to a `screenshots` folder using the file names above.
  
 ## Features
  
