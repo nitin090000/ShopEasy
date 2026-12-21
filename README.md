@@ -9,7 +9,9 @@ A full-stack e-commerce web application built with **PHP** and **MySQL**. Custom
  
 | Home page | Product details |
 |---|---|
-| ![Home](screenshots/home.png) | ![Product](screenshots/product.png) |
+| ![Home](<img width="1913" height="966" alt="Screenshot 2026-12-21 193301" src="https://github.com/user-attachments/assets/f4146802-6a03-421b-9a56-0fcf78f9cdc2" />
+)![Uploading Screenshot 2026-12-21 193301.png…]()
+) | ![Product](screenshots/product.png) |
  
 | Admin dashboard | Add product |
 |---|---|
